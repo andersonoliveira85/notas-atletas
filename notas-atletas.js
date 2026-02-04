@@ -16,25 +16,25 @@ let atletas = [
    notas: [10, 10, 10, 9, 9.5]
  }
 ];
-
-for (let i = 0; i < atletas.length; i++) {
-    let notas = atletas[i].notas;
-    notas.sort((a,b)=> a-b);
-    let notasComputadas = notas.slice(1,4)
-    let soma = 0;
-    notasComputadas.forEach(nota => {
-        soma += nota    
-    });
-    let media = soma/notasComputadas.length
-    
-    console.log(atletas[i].nome)
-    console.log("Notas Obtidas: " + notas)
-    console.log("Média Válida: "+ media + "\n")
-
+function notasAtletas(atletas){
+    for (let i = 0; i < atletas.length; i++) {
+        let notas = atletas[i].notas;
+        notas.sort((a,b)=> a-b);
+        let notasComputadas = notas.slice(1,4)
+        let soma = 0;
+        notasComputadas.forEach(nota => {
+            soma += nota    
+        });
+        let media = soma/notasComputadas.length
         
+        console.log(atletas[i].nome)
+        console.log("Notas Obtidas: " + notas)
+        console.log("Média Válida: "+ media + "\n")
+
+            
+    }
 }
-
-
+notasAtletas(atletas)
 
 
 
